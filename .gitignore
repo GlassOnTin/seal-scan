@@ -1,0 +1,16 @@
+__pycache__/
+*.py[cod]
+*.so
+*.o
+*.ply
+*.splat
+*.raw
+build/
+dist/
+*.egg-info/
+.pytest_cache/
+.ruff_cache/
+.venv/
+uv.lock
+calib_*.txt
+!tests/fixtures/calib_*.txt

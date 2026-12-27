@@ -1,0 +1,3 @@
+# 3DMakerpro Seal / Seal Lite dual UVC cameras (Sonix SN9C2855)
+SUBSYSTEM=="video4linux", ATTRS{idVendor}=="0c45", ATTRS{idProduct}=="636a", TAG+="uaccess"
+SUBSYSTEM=="video4linux", ATTRS{idVendor}=="0c45", ATTRS{idProduct}=="636b", TAG+="uaccess"
